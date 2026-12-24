@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.smoke.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SitMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

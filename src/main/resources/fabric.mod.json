@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "smokemod",
+  "version": "4.9.0",
+  "name": "Нарко Visuals",
+  "description": "Client-side visual-only mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.smoke.Keys",
+      "com.example.smoke.SmokeClient",
+      "com.example.smoke.ChatDrag",
+      "com.example.smoke.Wheelchair"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "smokemod.mixins.json"
+  ]
+}
